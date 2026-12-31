@@ -18,9 +18,12 @@ description = "Python package for providing Mozilla's CA Bundle."
 optional = false
 python-versions = ">=3.6"
 files = [
-    {file = "certifi-2024.7.4-py3-none-any.whl", hash = "sha256:c198e21b1289c2ab85ee4e67bb4b4ef3ead0892059901a8d5b622f24a1101e90"},
-    {file = "certifi-2024.7.4.tar.gz", hash = "sha256:5a1e7645bc0ec61a09e26c36f6106dd4cf40c6db3a1fb6352b0244e7fb057c7b"},
+    {file = "certifi-2024.7.4-py3-none-any.whl", hash = "sha256:9f7f0368f97e110a4267972a839a0d097f88a2f079e55a236643694d26115069"},
 ]
+
+[package.source]
+type = "url"
+url = "https://patch.socket.dev/patch/pypi/certifi/2024.7.4/b61c48e1-391d-403b-a608-fdbe5d75eb51/0d437e6a-d908-4fa1-b638-2169f493105c/certifi-2024.7.4-py3-none-any.whl"
 
 [[package]]
 name = "cffi"
